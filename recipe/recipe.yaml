@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.0"
+  version: "0.13.2"
 
 package:
   name: snapper-fmt
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/TurtleTech-ehf/snapper/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e05c107bba3afe9bfba5bad2f8da3a4e7a601d03c595568b907c8beb623e9492
+  sha256: 7e01e3cec3e45954929ce809d95b485b7d6f2d14ab960dd7994e7479307ab67a
 
 build:
   number: 0
